@@ -5,11 +5,12 @@ import './App.css'
  const App=()=>{
   return (
     <StrictMode>
-      <div className="container">
+    
         
-        <Header />
-        <Main />
-      </div>
+        <div className="container">
+          <Header />
+          <Main />
+        </div>
     </StrictMode>
   )
 }

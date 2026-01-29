@@ -3,13 +3,14 @@
   
   box-sizing: border-box;
   font-family: Inter,sans-serif;
+  
 }
 html{
   font-size: 16px;
 }
 body{
   background-color: #F5f1f6;
-
+  overflow-x: hidden;
 }
 
 .hsection{
@@ -22,6 +23,7 @@ body{
   background-color: #fefefe;
   height: 80px;
   box-shadow: 0px 1px 3px rgba(0,0,0,0.10),0px 1px 2px rgba(0,0,0,0.06);
+  width: 100%;
 }
 .hsection img{
   width: 50px;
@@ -31,27 +33,34 @@ body{
   font-weight: 400;
 
 }
+div.container{
+  height: 100vh;
+  overflow-y:auto ;
+  
+}
+::-webkit-scrollbar {/*scrollbar*/
+  width: 8px;
+}
 main{
-  
-  padding: 50px 30px 10px;
-  
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
   
 }
-.add-ingredient-form{
-display: flex;
-justify-content: center;
-/* align-items: center; */
-gap: 12px;
-height: 38px;
-}
+
 .add-ingredient-form>input{
   border-radius: 6px;
   border:1px solid #D1d5db;
   padding: 8px 13px;
-  box-shadow: 0px 1px 2px rgba(0,0,0,0.05);
+  box-shadow: 0px 1.5px 3px rgba(0,0,0,0.1),0px 1px 2px rgba(0, 0, 0, 0.05);
   flex-grow: 1;
-  min-width: 150px;
-  max-width: 400px;
+  min-width: 200px;
+  height: 2.3rem;
+  width: 350px;
+  margin-right: 10px;
 }
 .add-ingredient-form >button{
   
@@ -63,19 +72,19 @@ height: 38px;
   font-size: 0.875rem;
   border-radius: 7px;
   width:150px;
+  min-width: 125px;
+  height: 2rem;
 }
 .add-ingredient-form >button::before{
   content: "+";
   margin-right: 5px;
 }
 
-div.make{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin-top: 20px;
-  margin-right: 200px;
 
+div.make{
+  margin-top: 20px;
+  margin-right: 0;
+  align-items: flex-start;
 }
 
 ul.ingredients-list {
@@ -85,69 +94,39 @@ ul.ingredients-list > li {
     color: #475467;
     line-height: 28px;
 }
+.recipe-section
+{text-align: center;}
 
-/* /* main>ul{
-  list-style:inside;
-  
-}
-main>ul>li{
-  margin-block: 10px;
-} */
- /* @media(max-width:768px){
-  
-
-
-}  */
+@media (max-width: 768px) {
  
-.get-recipe-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-radius: 8px;
-    background: #F0EFEB;
-    padding: 10px 28px;
-   max-width:500px;
-      
+
+  .add-ingredient-form > input {
+    width: 100%;
+  }
+}
+.recipe-section {
+  text-align: left;      /* left-align text for readability */
+  padding: 1rem;
+  max-width: 700px;
+  margin: 0 auto;
 }
 
-.get-recipe-container h3 {
-    font-size: 1.125rem;
-    font-weight: 500;
-    line-height: 24px;
+.suggested-recipe-container h1,
+.suggested-recipe-container h2,
+.suggested-recipe-container h3 {
+  text-align: center;    /* center titles if any */
 }
 
-.get-recipe-container p {
-    color: #6B7280;
-    font-size: 0.875rem;
-    line-height: 20px;
+.suggested-recipe-container ul,
+.suggested-recipe-container ol {
+  margin-left: 1.5rem;  /* indent lists */
+  margin-bottom: 1rem;
 }
 
-
-.get-recipe-container button {
-    border: none;
-    border-radius: 6px;
-    background: #D17557;
-    box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
-    color: #FAFAF8;
-    padding: 9px 17px;
-    font-family: Inter, sans-serif;
-    font-size: 0.875rem;
-    cursor: pointer;
+.suggested-recipe-container li {
+  margin-bottom: 0.5rem;
 }
 
-.recipecontainer{
-  margin-top: 30px;
-  padding: 10px 10px;
-}
-.suggested-recipe-container {
-    
-    color: #475467;
-    line-height: 28px;
-    font-size: 1.125rem;
-    font-weight: 400;
-    
-}
-
-.suggested-recipe-container ul li, .suggested-recipe-container ol li {
-    margin-bottom: 8px;
+.suggested-recipe-container strong {
+  font-weight: 600;
 }

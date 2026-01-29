@@ -1,12 +1,10 @@
-import claudeicon from '/chef-claude-icon.png';
-const Header=()=>{
-    return(
-    
-            <header className='hsection'>
-                <img src={claudeicon} alt='Claude icon' />
-                <h1>Chef Claude</h1>
-            </header>
-        
-    )
+import claudeIcon from "/chef-claude-icon.png";
+
+export default function Header() {
+  return (
+    <header className="hsection">
+      <img src={claudeIcon} alt="Chef Claude logo" />
+      <h1>Chef Claude</h1>
+    </header>
+  );
 }
-export default Header;
